@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Young's Lawn Care | Birch Run & Bridgeport, MI</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('hero.jpg');
+background-size:cover;
+background-position:center;
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#2e7d32;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin:5px;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#1b5e20;
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#1b5e20;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.card h3{
+color:#2e7d32;
+margin-bottom:10px;
+}
+
+.about{
+background:white;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.contact{
+background:#1b5e20;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+color:white;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.phone{
+font-size:2rem;
+font-weight:bold;
+margin:20px 0;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>Young's Lawn Care</h1>
+
+<p>
+Professional Lawn Care & Property Maintenance<br>
+Birch Run • Bridgeport • Surrounding Areas
+</p>
+
+<a href="tel:9892458439" class="btn">Call Now</a>
+
+<a href="mailto:ChristopherY2827@gmail.com" class="btn">
+Get Free Estimate
+</a>
+
+</div>
+</header>
+
+<section class="about">
+<h2>About Young's Lawn Care</h2>
+
+<p style="max-width:900px;margin:auto;text-align:center;">
+At Young's Lawn Care, we provide reliable lawn mowing,
+trimming, edging, property maintenance, and overgrown lot
+cleanup services throughout Birch Run, Bridgeport, and
+surrounding communities.
+
+Using professional zero-turn equipment, we deliver clean,
+professional results while keeping customer satisfaction
+our top priority. Whether you need routine mowing or a
+property brought back under control, we're ready to help.
+</p>
+
+</section>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Lawn Mowing</h3>
+<p>Professional mowing with zero-turn equipment.</p>
+</div>
+
+<div class="card">
+<h3>Edging</h3>
+<p>Crisp edges around driveways, sidewalks and beds.</p>
+</div>
+
+<div class="card">
+<h3>String Trimming</h3>
+<p>Clean trimming around fences, trees and obstacles.</p>
+</div>
+
+<div class="card">
+<h3>Overgrown Lots</h3>
+<p>Bring neglected properties back under control.</p>
+</div>
+
+<div class="card">
+<h3>Bush Trimming</h3>
+<p>Keep shrubs and hedges neat and attractive.</p>
+</div>
+
+<div class="card">
+<h3>Property Maintenance</h3>
+<p>Seasonal cleanup and lawn upkeep services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Why Choose Us?</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Free Estimates</h3>
+</div>
+
+<div class="card">
+<h3>Professional Equipment</h3>
+</div>
+
+<div class="card">
+<h3>Locally Owned</h3>
+</div>
+
+<div class="card">
+<h3>Reliable Service</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg" alt="Lawn Care Work">
+<img src="photo2.jpg" alt="Lawn Care Work">
+<img src="photo3.jpg" alt="Lawn Care Work">
+<img src="photo4.jpg" alt="Lawn Care Work">
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Get Your Free Estimate Today</h2>
+
+<div class="phone">
+989-245-8439
+</div>
+
+<p>
+Email: ChristopherY2827@gmail.com
+</p>
+
+<br>
+
+<a href="tel:9892458439" class="btn">Call Now</a>
+
+</section>
+
+<footer>
+<p>
+© 2026 Young's Lawn Care | Birch Run & Bridgeport, Michigan
+</p>
+</footer>
+
+</body>
+</html>
